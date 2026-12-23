@@ -97,4 +97,5 @@ Le tout est dans un bloc `<div class="post-fac">` que vous pouvez habiller en CS
 
 * **Si l'on décoche tous les types de pages**, le plugin ne s'affiche plus nulle part.
 * **Le HTML du flux distant est toujours nettoyé** : même si « Retirer le code HTML » n'est pas coché, les balises dangereuses sont retirées avant l'affichage.
+* **Le flux est gardé en cache 30 minutes** : une nouveauté du site distant peut donc mettre ce temps à apparaître.
 * **Flux injoignable** : si le flux ne répond pas ou n'est pas valide, rien n'est affiché sous le billet, sans message d'erreur.

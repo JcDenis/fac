@@ -83,11 +83,9 @@ class Frontend
                 $format = new Format($formats[$fac_format->strField('meta_id')]);
             }
 
-            // Read feed url
-            $cache = is_dir(App::config()->cacheRoot() . '/fac') ? App::config()->cacheRoot() . '/fac' : null;
-
+            // Read feed url, the reader keeps it in its own folder of Dotclear cache
             try {
-                $feed = Reader::quickParse($fac_url->strField('meta_id'), $cache);
+                $feed = Reader::quickParse($fac_url->strField('meta_id'), App::config()->cacheRoot());
             } catch (Exception $e) {
                 $feed = null;
             }
