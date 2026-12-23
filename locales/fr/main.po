@@ -95,10 +95,10 @@ msgid "Title format:"
 msgstr "Format du titre :"
 
 msgid "Format can be:"
-msgstr "Le format peut-être :"
+msgstr "Le format peut être :"
 
 msgid "Over title format:"
-msgstr "Format au survole du titre :"
+msgstr "Format au survol du titre :"
 
 msgid "Maximum length of title:"
 msgstr "Longueur maximum du titre :"
