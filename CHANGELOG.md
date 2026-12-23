@@ -1,3 +1,9 @@
+fac 1.10 - 2026.12.23
+===========================================================
+* [fix] Use the cache of Dotclear, distant feed was read on each display of the entry (#2)
+* [lang] Fix typos in French translation (#3)
+* [refactor] Apply Rector suggestions
+
 fac 1.9 - 2026.11.22
 ===========================================================
 * [compat] Use dotclear.toggleWithLegend() instead of deprecated jQuery plugin
