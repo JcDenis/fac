@@ -86,7 +86,7 @@ class Frontend
             // Read feed url, the reader keeps it in its own folder of Dotclear cache
             try {
                 $feed = Reader::quickParse($fac_url->strField('meta_id'), App::config()->cacheRoot());
-            } catch (Exception $e) {
+            } catch (Exception) {
                 $feed = null;
             }
 
@@ -125,7 +125,7 @@ class Frontend
 
             // Enrties limit
             $entrieslimit = $format->lineslimit;
-            $uselimit     = $entrieslimit > 0 ? true : false;
+            $uselimit     = $entrieslimit > 0;
 
             echo
             '<div class="post-fac">' .
